@@ -6,13 +6,14 @@ The data transfer is achieved using QR code with an encrypted payload.
 
 ## Design Philosophies
 
- - This project aims to fulfil the requirements of the assignment using the simplest and lightest-touch method available. It has some pros, and several cons, and I am happy to talk more about these in the interview.
+ - This project aims to fulfil the requirements of the assignment using the simplest and lightest-touch design available. It has some pros, and several cons, and I am happy to talk more about these in the interview.
  - Since it was not specified in the assessment, I have avoided assuming any hardware or peripheral specifications/constraints of the Teton devices themselves.
  - As I only possess a phone and a laptop, using a second laptop as the configurator was not an available option.
 
 ## Demo Video
 
-A screen recorded video of myself providing a working demonstration of this workflow is provided in the `docs` folder.
+I have recorded a screen recording video providing a working demonstration of this workflow.
+I have uploaded this to Google Drive and a link for access has been emailed to you.
 
 ## Procedural Flow
 
